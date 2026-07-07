@@ -1,0 +1,6 @@
+{
+  "name": "Türkiye Landmarks AI",
+  "description": "An AI-powered generator that identifies famous historical monuments and natural landmarks in Turkey based on city names, and generates beautiful photographs of them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
